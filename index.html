@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Devlog — Bloompath</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <h1 class="title">⬡ Bloompath — Devlog</h1>
+      <p class="subtitle">✦ Construyendo un juego de vida tranquila desde cero ✦</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="list-view" class="view">
+      <h2>Entradas</h2>
+      <div id="posts-list" class="posts-list">Cargando…</div>
+    </section>
+
+    <section id="post-view" class="view hidden">
+      <button id="back-btn" class="btn">◀ Volver</button>
+      <article id="post-content" class="post-content">Cargando…</article>
+    </section>
+  </main>
+
+  <footer class="site-footer">edopalomino © <span id="year"></span> — Devlog</footer>
+
+  <!-- Markdown parser desde CDN (sin Node) -->
+  <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
